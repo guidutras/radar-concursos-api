@@ -111,10 +111,13 @@ A entidade Concurso armazena informações sobre órgão, cargo,
 remuneração, lotação, vagas, status, datas de inscrição,
 data da prova e link do edital.
 
+
 ## Front-end
 
-A interface da aplicação está disponível em um repositório
-independente, denominado radar-concursos-front.
+A interface da aplicação está disponível no repositório:
+
+[Radar de Concursos — Front-end](https://github.com/guidutras/radar-concursos-front)
+
 
 ## Observações
 
